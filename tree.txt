@@ -1,0 +1,14 @@
+Folder PATH listing for volume External WD
+Volume serial number is 1064-7443
+E:.
+¦   main.cpp
+¦   main.exe
+¦   README.md
+¦   tree.txt
+¦   
++---folderA
+    ¦   New Text Document.txt
+    ¦   
+    +---folderB
+            test.txt
+            
